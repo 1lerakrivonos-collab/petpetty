@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetStay — Знайдіть ідеальний готель для вашого улюбленця</title>
+    <style>
+        :root {
+            --primary: #ff7e5f;
+            --secondary: #feb47b;
+            --dark: #2d3436;
+            --light: #f9f9f9;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background: var(--light); color: var(--dark); }
+        header { background: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+        .hero { height: 400px; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; }
+        .search-bar { background: white; padding: 20px; border-radius: 10px; display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; justify-content: center; }
+        input, select, button { padding: 12px; border: 1px solid #ddd; border-radius: 5px; }
+        button { background: var(--primary); color: white; border: none; cursor: pointer; transition: 0.3s; }
+        button:hover { background: var(--secondary); }
+        .hotels { padding: 50px 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .hotel-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        .hotel-card img { width: 100%; height: 200px; object-fit: cover; }
+        .hotel-info { padding: 15px; }
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 PetStay</div>
+    <nav>Про нас | Готелі | Відгуки | Кабінет</nav>
+</header>
+
+<section class="hero">
+    <h1>Відпустка у вас — канікули у них!</h1>
+    <p>Знайдіть перевірений готель для вашого собаки чи котика за лічені хвилини.</p>
+    <div class="search-bar">
+        <select>
+            <option>Тип тварини</option>
+            <option>Собака</option>
+            <option>Кіт</option>
+        </select>
+        <input type="text" placeholder="Місто (наприклад, Київ)">
+        <input type="date">
+        <button>Знайти готель</button>
+    </div>
+</section>
+
+<section class="hotels">
+    <div class="hotel-card">
+        <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=500&q=60" alt="Hotel 1">
+        <div class="hotel-info">
+            <h3>Готель "Лапки та Хвости"</h3>
+            <p>Київ, Оболонь • ⭐ 4.9</p>
+            <p><strong>500 грн / доба</strong></p>
+        </div>
+    </div>
+    <div class="hotel-card">
+        <img src="https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=500&q=60" alt="Hotel 2">
+        <div class="hotel-info">
+            <h3>VIP Pet Resort</h3>
+            <p>Львів, Центр • ⭐ 5.0</p>
+            <p><strong>850 грн / доба</strong></p>
+        </div>
+    </div>
+    <div class="hotel-card">
+        <img src="https://images.unsplash.com/photo-1524511751214-b0a384dd9faf?auto=format&fit=crop&w=500&q=60" alt="Hotel 3">
+        <div class="hotel-info">
+            <h3>Зооготель "Затишок"</h3>
+            <p>Одеса, Аркадія • ⭐ 4.7</p>
+            <p><strong>400 грн / доба</strong></p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; Розробник: [Ваше Прізвище та Ім'я], 2026</p>
+    <p>v.prizvyshche@knute.edu.ua</p>
+</footer>
+
+</body>
+</html>
